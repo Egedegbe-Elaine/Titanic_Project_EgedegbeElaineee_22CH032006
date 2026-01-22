@@ -1,0 +1,6 @@
+Name:Egedegbe Elaine
+Matric Number:22CH032006
+Machine Learning Algorithm Used: Random Forest Classifier
+Model persistence method used: Pickle
+Live URL of the hosted application:
+GitHub repository link:https://github.com/Egedegbe-Elaine/Titanic_Project_EgedegbeElaine_22CH032006
